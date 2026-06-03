@@ -1,0 +1,98 @@
+.hero {
+  background: var(--white);
+  border-radius: 20px;
+  padding: 52px 48px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+  animation: fadeUp 0.7s ease both;
+}
+
+.blob-wrap {
+  flex-shrink: 0;
+  width: 180px;
+  height: 180px;
+  position: relative;
+  cursor: pointer;
+}
+
+.blob-wrap svg.blob-shape {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.08));
+}
+
+.blob-upload-hint {
+  display: none;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 2.6rem;
+  line-height: 1.05;
+  margin-bottom: 6px;
+}
+
+
+.hero-text .subheading {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300;
+  font-size: 1.25rem;
+  color: var(--text-mid);
+  margin-bottom: 14px;
+  line-height: 1.35;
+}
+
+.hero-text .currently {
+  font-size: 0.88rem;
+  color: var(--text-mid);
+  margin-bottom: 22px;
+}
+
+.hero-text .currently strong {
+  color: var(--nav-active);
+  font-weight: 500;
+}
+
+.socials {
+  display: flex;
+  gap: 14px;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: var(--icon-bg);
+  border-radius: 8px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.socials a:hover {
+  background: var(--nav-active);
+  transform: translateY(-3px);
+}
+
+.socials a svg {
+  fill: var(--white);
+  width: 18px;
+  height: 18px;
+}
+
+.socials a i {
+  color: #7a5f43;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.socials a:hover i {
+  color: #fff;
+}

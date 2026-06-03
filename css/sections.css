@@ -1,0 +1,22 @@
+.socials-section h2 {
+  text-align: center;
+}
+
+.socials-section .socials {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer-note {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #888;
+  margin: 1.5rem auto 0.75rem;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+  max-width: 100%;
+}
+
+.footer-note:hover {
+  color: #555;
+}
